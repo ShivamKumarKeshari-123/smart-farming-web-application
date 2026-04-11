@@ -1,0 +1,69 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root (clean light theme) */
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Body (MAIN BACKGROUND IMAGE) */
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+
+  /* 🌾 Farming Background */
+  background: url("./assets/farming.jpg") no-repeat center center/cover;
+
+  /* Navbar space */
+  margin-top: 70px;
+}
+
+/* Overlay (text clear रहेगा) */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  z-index: -1;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: #2e7d32;
+  font-weight: 500;
+}
+
+a:hover {
+  color: #1b5e20;
+}
+
+/* Buttons */
+button {
+  border-radius: 6px;
+  padding: 8px 16px;
+  border: none;
+  background: #2e7d32;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+/* Headings */
+h1 {
+  font-size: 2.5em;
+  color: #2e7d32;
+}

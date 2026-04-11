@@ -1,0 +1,48 @@
+.dashboard {
+  text-align: center;
+  padding: 40px;
+}
+
+.dashboard h1 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.welcome {
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #f1f8e9;
+  padding: 20px;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.logout-btn {
+  margin-top: 30px;
+  padding: 10px 20px;
+  background: #c62828;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.logout-btn:hover {
+  background: #b71c1c;
+}

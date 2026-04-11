@@ -1,0 +1,88 @@
+.home {
+  text-align: center;
+}
+
+/* Hero Section */
+.hero {
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(rgba(193, 201, 193, 0.7), rgba(231, 223, 223, 0.7)),
+              url("../assets/plant.jpg") no-repeat center/cover;
+  color: rgba(14, 6, 6, 0.463);
+  font-weight: bold;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-outline {
+  padding: 10px 20px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+/* Features Section */
+.features {
+  padding: 40px 20px;
+}
+
+.features h2 {
+  margin-bottom: 20px;
+  color: #2e7d32;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.9);
+  padding: 20px;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* About Section */
+.about {
+  padding: 40px;
+  background: #e8f5e9;
+}
