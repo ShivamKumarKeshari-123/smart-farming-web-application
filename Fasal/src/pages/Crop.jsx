@@ -1,12 +1,13 @@
 import React, { useEffect, useState } from "react";
 import "./Page.css";
+import { API_BASE } from "../api";
 
 function Crop() {
   const [crops, setCrops] = useState([]);
 
   // 🔥 BACKEND SE DATA FETCH
   useEffect(() => {
-    fetch("http://localhost:5000/api/crop")
+    fetch(`${API_BASE}/api/crop`)
       .then(res => res.json())
       .then(data => setCrops(data))
       .catch(err => console.log(err));

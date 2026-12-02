@@ -1,0 +1,10 @@
+{
+  "name": "smart-farming-web-application",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm --prefix Backend install --omit=dev && npm --prefix Fasal install && npm --prefix Fasal run build",
+    "build": "npm --prefix Backend install --omit=dev && npm --prefix Fasal install && npm --prefix Fasal run build",
+    "start": "node server.js"
+  }
+}

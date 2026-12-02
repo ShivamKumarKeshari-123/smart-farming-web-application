@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./Dashboard.css";
+import { API_BASE } from "../api";
 
 function Dashboard() {
   const [message, setMessage] = useState("");
@@ -14,7 +15,7 @@ function Dashboard() {
       return;
     }
 
-    fetch("http://localhost:5000/dashboard", {
+    fetch(`${API_BASE}/dashboard`, {
       headers: {
         Authorization: token
       }
